@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Management System</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- HEADER -->
+    <header class="page-header">
+        <h1>Student Management System</h1>
+    </header>
+
+    <!-- NAVIGATION BUTTONS -->
+    <nav class="quick-actions">
+
+        <a href="/add-student" class="action-btn add-action">
+            + Add Student
+        </a>
+
+        <a href="/search" class="action-btn search-action">
+            🔍 Search Student
+        </a>
+
+        <a href="/dashboard" class="action-btn dashboard-action">
+            ▦ Dashboard
+        </a>
+
+    </nav>
+
+    <!-- WELCOME SECTION -->
+    <section class="welcome-section">
+
+        <div class="welcome-content">
+
+            <h2>
+               
+                <span> Welcome to Student Management System</span>
+            </h2>
+
+            <p>
+                A simple and efficient way to manage student records
+                using Python Flask and SQLite.
+            </p>
+
+            <ul>
+                <li>✓ Add Student Records</li>
+                <li>✓ Search Student Details</li>
+                <li>✓ View Student Dashboard</li>
+                <li>✓ Edit and Delete Records</li>
+            </ul>
+
+            <a href="/add-student" class="explore-btn">
+                Explore Now →
+            </a>
+
+        </div>
+
+        <!-- ILLUSTRATION -->
+        <div class="welcome-illustration">
+
+            <div class="book-icon">📚</div>
+
+            <div class="cap-icon">🎓</div>
+
+            <div class="student-icon">👩‍🎓</div>
+
+            <h3>Student Records</h3>
+
+            <p>Organized • Simple • Efficient</p>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>
+            Student Management System |
+            Developed using Python Flask & SQLite
+        </p>
+    </footer>
+
+</div>
+
+</body>
+</html>

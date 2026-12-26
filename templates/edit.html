@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Edit Student</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- HEADER -->
+    <header class="page-header">
+
+        <h1>Edit Student Details</h1>
+
+        <p>Update student information</p>
+
+    </header>
+
+    <!-- EDIT FORM -->
+    <section class="add-student">
+
+        <h2>Student Information</h2>
+
+        <form action="/edit/{{ student.id }}" method="POST">
+
+            <input
+                type="text"
+                name="name"
+                value="{{ student.name }}"
+                placeholder="Enter Student Name"
+                required
+            >
+
+            <input
+                type="text"
+                name="roll"
+                value="{{ student.roll }}"
+                placeholder="Enter Roll Number"
+                required
+            >
+
+            <input
+                type="text"
+                name="course"
+                value="{{ student.course }}"
+                placeholder="Enter Course"
+                required
+            >
+
+            <button type="submit">
+                Update Student
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- BACK TO SEARCH -->
+    <div class="page-navigation">
+
+        <a href="/search" class="action-btn home-action">
+            Back to Search
+        </a>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>
+            Student Management System |
+            Python Flask & SQLite
+        </p>
+
+    </footer>
+
+</div>
+
+</body>
+</html>

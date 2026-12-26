@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Dashboard</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<div class="container dashboard-page">
+
+    <!-- DASHBOARD HEADER -->
+
+    <header class="dashboard-header">
+
+        <h1>Student Dashboard</h1>
+
+        <p>Overview of student records and statistics</p>
+
+    </header>
+
+
+    <!-- DASHBOARD SECTION -->
+
+    <section class="dashboard-section">
+
+        <h2>Dashboard Overview</h2>
+
+        <div class="dashboard-grid">
+
+            <!-- TOTAL STUDENTS -->
+
+            <div class="stat-card students-card">
+
+                <div class="stat-icon">
+                    👨‍🎓
+                </div>
+
+                <h3>Total Students</h3>
+
+                <span>{{ total_students }}</span>
+
+            </div>
+
+
+            <!-- TOTAL COURSES -->
+
+            <div class="stat-card courses-card">
+
+                <div class="stat-icon">
+                    📚
+                </div>
+
+                <h3>Total Courses</h3>
+
+                <span>{{ total_courses }}</span>
+
+            </div>
+
+
+            <!-- LATEST STUDENT -->
+
+            <div class="stat-card latest-card">
+
+                <div class="stat-icon">
+                    🏆
+                </div>
+
+                <h3>Latest Student</h3>
+
+                <span>
+                    {% if latest_student %}
+                        {{ latest_student["name"] }}
+                    {% else %}
+                        No Students
+                    {% endif %}
+                </span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PAGE NAVIGATION -->
+    <div class="student-navigation">
+
+        <a href="/" class="nav-btn home-btn">
+            🏠 Back to Home
+        </a>
+
+    </div>
+
+
+    <!-- FOOTER -->
+
+    <footer class="dashboard-footer">
+
+        <p>
+            Student Management System |
+            Developed using Python Flask & SQLite
+        </p>
+
+    </footer>
+
+</div>
+
+</body>
+</html>
